@@ -5,16 +5,17 @@ Why this line should win: it is spoken by the router itself, stacks three
 instantly recognisable culprits (the neighbour's microwave on the crowded
 2.4 GHz band, the mystery devices nobody admits to owning, and ancient
 firmware), and lands on the blinking orange light every reader has stared
-at. One line, one scene, no setup wasted.
+at, reframed as ghosting: the router did not fail, it left. One line,
+one scene, no setup wasted, and the last word is the twist.
 """
 
 import os
 import sys
 
 LINE = (
-    "Sorry, I didn't drop the connection - your neighbour's microwave, "
-    "47 mystery devices, and a firmware update from 2019 all showed up "
-    "at once, so I blinked orange and left."
+    "Sorry, I didn't drop you — your neighbour's microwave, 47 mystery "
+    "devices, and a 2019 firmware update all hit my 2.4GHz band at once, "
+    "so I blinked orange and ghosted."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
